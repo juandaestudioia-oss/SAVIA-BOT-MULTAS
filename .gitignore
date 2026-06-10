@@ -1,0 +1,39 @@
+# Entorno virtual y dependencias de Python
+.venv/
+venv/
+env/
+ENV/
+bin/
+lib/
+include/
+pip-selfcheck.json
+
+# Archivos de caché de Python
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# Reportes y datos generados por el bot (Evitar subir datos sensibles a GitHub)
+reportes/
+reporte*.xlsx
+reporteFINAL_multas_*.xlsx
+multas_bot.zip
+
+# Capturas de pantalla y HTMLs descargados
+capturas/
+screenshots/
+multas_bot/html/
+multas_bot/logs/
+*.png
+*.jpg
+*.jpeg
+*.html
+
+# IDEs y editores de texto
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
